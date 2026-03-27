@@ -1,5 +1,6 @@
-Version inicial del proyecto 
-HEAD
-Funcionalidad Login 
-Funcionalidad Registro 
-rama_registro
+Version inicial del proyecto
+Funcionalidad Login
+Funcionalidad Registro
+Funcionalidad Perfil
+Funcionalidad Reportes
+Funcionalidad Configuracion
