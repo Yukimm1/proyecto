@@ -1,2 +1,6 @@
 Version inicial del proyecto 
+<<<<<<< HEAD
 Funcionalidad Login 
+=======
+Funcionalidad Registro 
+>>>>>>> rama_registro
